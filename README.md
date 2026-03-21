@@ -1,5 +1,5 @@
 # 💫 About Me:
-Iam  Rajat Kumar Dua, a Full-Stack Developer specializing in modern frontend and 3D web experiences. Built with Next.js 14, TypeScript, and Tailwind CSS. Features custom animations (Framer Motion) and immersive 3D rendering
+Hello! I'm Rajat Kumar Dua, a Full-Stack Software Engineer driven by a passion for creating clean, performant, and highly interactive web applications. I thrive at the intersection of powerful backends and compelling user experiences.
 
 
 ## 🌐 Socials:
